@@ -55,7 +55,7 @@ For my text file I decided to do use the 5-grams method simply because it didn't
 
 ### 4.2
 Put you text file (I named mine "ebook_fr.txt) in the same directory than text2ngram (so that the command will be easier). 
-Then here are the command lines to create a 5-grams database from your text file (execute them one after the other) :  
+Then here are the command lines to create a 5-grams database from your text file (execute them one by one) :  
 
     `text2ngram -n5 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_fr.db ebook_fr.txt`
     `text2ngram -n4 -a -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_fr.db ebook_fr.txt`
