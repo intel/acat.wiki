@@ -14,11 +14,11 @@ ira iniciar o text2ngram
 Dentro do cmd "ainda vamos colocar o txt dentro de um banco de dados em 5 partes"
 então basta voce digitar os comandos um por um:
 
-`'text2ngram -n5 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_ptbr.db ebook_ptbr.txt'`
-`'text2ngram -n4 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_ptbr.db ebook_ptbr.txt'`
-`'text2ngram -n3 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_ptbr.db ebook_ptbr.txt'`
-`'text2ngram -n2 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_ptbr.db ebook_ptbr.txt'`
-`'text2ngram -n1 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_ptbr.db ebook_ptbr.txt'`
+`*'text2ngram -n5 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_ptbr.db ebook_ptbr.txt'`
+`*'text2ngram -n4 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_ptbr.db ebook_ptbr.txt'`
+`*'text2ngram -n3 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_ptbr.db ebook_ptbr.txt'`
+`*'text2ngram -n2 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_ptbr.db ebook_ptbr.txt'`
+`*'text2ngram -n1 -f sqlite -o C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\database_ptbr.db ebook_ptbr.txt'`
 
 Apos esse processo voce vai ter criado um banco com o nome `database_ptbr.db` na pasta `C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\` va a pasta para verificar se o arquivo foi criado.
 
