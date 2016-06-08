@@ -1,7 +1,7 @@
 Muitas pessoas tiveram dificuldade de esta fazendo a alteração do idioma para portugues com isso estou fazendo essa documentação
 com base na documentação do samalkah. Fiz isso no Windows 8, criando um novo banco de dados em português (brasileiro) baseado em um livro brasileiro. Tenha em mente que é melhor você utilizar um texto produzido pelo próprio usuário.Esta documentação tem como objetivo ajudar usuários do ACAT assim ajudando muito as pessoas pois  a versão original é encontrada apenas em Inglês.
 
-##1Introdução
+##1.Introdução
 Para criação do banco de dados é necessário a ferramenta "text2ngram" essa ferramenta é instalada durante a instalação do ACAT. Seu diretório padrão é  `"C: \ Program Files (x86) \ presságio \ bin \"`  Esta ferramenta é utilizada no final da instalação para gera o banco de dados padrão para previsão de palavras a partir de um arquivo de texto.
 
 Como você pode observar a linguagem padrão do ACAT é ingles. Para utilizar o português oque teremos de fazer é bastante simples basta encontra um texto em português para construir um novo banco de dados a partir dele. Isso que vou esta explicando nessa documentação.
