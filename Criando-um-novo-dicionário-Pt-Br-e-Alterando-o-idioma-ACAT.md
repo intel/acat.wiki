@@ -19,7 +19,7 @@ vai falar.
 
 O livro que eu utilizei foi um dos livros desse site aqui [Link pra baixar livros Txt](http://senhorlivreiro.blogspot.com.br/)
 
-## 3. Transformando o texto para text2mgram
+## 3. Transformando o texto para text2ngram
 
 Para ser adequado para o text2ngram o texto de entrada que voce escolher tem que ser um arquivo puro
 de Txt simples no UTF-8 esse é o suficiente.
@@ -40,13 +40,13 @@ No final seu texto sera apenas uma linha muito grande.
 
 
 Após configura o texto "ebook_ptbr.txt" o arquivo texto com o nome "ebook_ptbr.txt" cole dentro da pasta` C:\Program Files (x86)\presage\bin `
-##3 Instala Text2ngram
+##4 Instale o Text2ngram
 Você vai baixar o Text2Ngram [Baixar Text2Ngram site  oficial](http://homepages.inf.ed.ac.uk/lzhang10/ngram.html)
 extrair todos os arquivos para um pasta qualquer ao extrair copie todos os
 arquivos para a pasta `C:\Program Files (x86)\presage\bin `
 
 
-###3.1 Iniciando o Text2ngram
+###4.1 Iniciando o Text2ngram
 O seu arquivo texto com o nome ebook_ptbr.txt cole dentro da pasta `C:\Program Files (x86)\presage\bin`
 após voce vai ter que abrir o prompt de comando como administrador (digite "cmd" 
 no campo de busca do menu iniciar, em seguida, clique direito em  "Prompt de comando" e selecione "Abrir como Administrador").
@@ -58,7 +58,7 @@ em seguida digite ` text2ngram.exe` ira iniciar o text2ngram
 ***
 ![git 3](https://cloud.githubusercontent.com/assets/14029692/15883315/7504a14e-2d1d-11e6-8b43-f5c97d10cfb4.PNG)
 ***
-###3.2 Gerando Banco de dados
+###4.2 Gerando Banco de dados
 Dentro do cmd "ainda vamos colocar o txt dentro de um banco de dados em 5 partes"
 então basta voce digitar os comandos um por um:
 
@@ -72,7 +72,7 @@ então basta voce digitar os comandos um por um:
 ***
 Apos esse processo voce vai ter criado um banco com o nome `database_ptbr.db` na pasta `C:\Intel\ACAT\Users\ACAT\WordPredictors\Presage\` va a pasta para verificar se o arquivo foi criado.
 
-## **4. Configurando o ACAT para o novo Banco**
+## **5. Configurando o ACAT para o novo Banco**
 
 Para configura o ACAT para usar o novo banco de dados vá ao seguinte diretório `C:\Intel\ACAT\Users\ACAT`e abra o arquivo "PresageWordPredictorSettings.xml" com o Notepad ++
 e altere essa linha do arquivo  de `<DatabaseFileName>database.db</DatabaseFileName>`
