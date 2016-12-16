@@ -28,7 +28,7 @@ To use your own language, all you have to do is to find a text in your language 
 For my personal use I choosed the book "A se tordre" : https://www.gutenberg.org/files/13834/13834-0.txt. It's not a new one but it should to the job.
 
 
-## **3. Formating the text for text2ngram**
+## **3. Formatting the text for text2ngram**
 
 To be well parsed by text2ngram the input text you choosed must be a pure raw text file. Don't use pdf, jpeg or these kinds of format. For example a simple ".txt" in UTF-8 file is perfect.
 
